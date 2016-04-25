@@ -12,7 +12,7 @@ See the nuget site for details: [https://www.nuget.org/packages/Parse](https://w
 
       ParseClient.initialize(new ParseClient.Configuration {
         ApplicationId = "YOUR_APP_ID",
-        Server = "http://YOUR_PARSE_SERVER/parse/"
+        Server = "http://YOUR_PARSE_SERVER/parse/" // trailing slash is important
       });
 
 **Server URL**
